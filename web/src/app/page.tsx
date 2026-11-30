@@ -38,16 +38,7 @@ export default function Home() {
             >
               CV
             </Link>
-            . I take pride in building products on the side too.
-            Most recently{" "}
-            <Link
-              href="/openhedge"
-              className="font-medium underline underline-offset-4"
-            >
-              Openhedge
-            </Link>
-            , an OSS hedging tool for prediction markets and event contracts which is deployed as an MCP server that can be connected to from your
-            favourite agent like Grok, Cursor, Codex, or Claude.
+            .
             I had a short stint at competing in {" "}
             <ExternalLink
               href={KAGGLE_HREF}

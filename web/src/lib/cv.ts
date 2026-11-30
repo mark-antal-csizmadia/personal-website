@@ -92,12 +92,6 @@ export const education: CvEntry[] = [
 
 export const misc: CvMiscItem[] = [
   {
-    title: "Openhedge",
-    href: "/openhedge",
-    detail:
-      "Building OSS hedging tools for prediction markets and event contracts, including an MCP server that agents can connect to.",
-  },
-  {
     title: "Kaggle",
     href: KAGGLE_HREF,
     detail: "Dabbled in machine learning competitions for a while.",

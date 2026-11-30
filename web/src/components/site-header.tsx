@@ -6,13 +6,11 @@ import { usePathname } from "next/navigation";
 import { cn } from "cn";
 
 const writingCodeHref = "/is-mark-writing-code";
-const openhedgeHref = "/openhedge";
 const cvHref = "/cv";
 
 export function SiteHeader() {
   const pathname = usePathname();
   const writingCodeActive = pathname === writingCodeHref;
-  const openhedgeActive = pathname === openhedgeHref;
   const cvActive = pathname === cvHref;
 
   return (
@@ -33,18 +31,6 @@ export function SiteHeader() {
             )}
           >
             CV
-          </Link>
-          <Link
-            href={openhedgeHref}
-            aria-current={openhedgeActive ? "page" : undefined}
-            className={cn(
-              "text-sm underline-offset-4 hover:text-foreground hover:underline",
-              openhedgeActive
-                ? "font-medium text-foreground"
-                : "text-muted-foreground",
-            )}
-          >
-            Openhedge
           </Link>
           <Link
             href={writingCodeHref}
