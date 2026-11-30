@@ -17,10 +17,14 @@ npm run generate-dataset   # one-off; dataset is committed
 npm run dev
 ```
 
-## Railway
+## Cloudflare Pages
 
-The site deploys as a single `web` service. Railway Root Directory must be `web` (the git root is not a Next.js app). Config-as-code is [`web/railway.toml`](web/railway.toml).
+The site is a static export (`output: "export"`) hosted on Cloudflare Pages.
 
-No service variables are required.
+- Root directory: `web`
+- Build command: `npm run build`
+- Output directory: `out`
+
+`public/_headers` sets image content types for the extensionless metadata images.
 
 Public hostname is `https://markcsizmadia.com` (`www` redirects there via Cloudflare).

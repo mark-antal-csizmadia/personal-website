@@ -5,6 +5,7 @@ const wsStub = path.join(__dirname, "src/lib/ml/ws-stub.cjs");
 const nodeStub = path.join(__dirname, "src/lib/ml/node-stub.cjs");
 
 const nextConfig: NextConfig = {
+  output: "export",
   transpilePackages: ["@wlearn/xgboost", "@wlearn/core"],
   turbopack: {
     resolveAlias: {

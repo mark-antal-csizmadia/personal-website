@@ -9,3 +9,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}${route}`,
   }));
 }
+
+export const dynamic = "force-static";
